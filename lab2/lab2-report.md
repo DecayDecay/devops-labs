@@ -1,12 +1,6 @@
-University: ITMO University
-
-Faculty: FICT
-
 Course: Введение в веб технологии
 
 Year: 2026
-
-Group: U4125
 
 Author: Vasilev Anton
 

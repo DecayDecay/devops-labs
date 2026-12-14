@@ -1,16 +1,15 @@
-# DevOps Lab - Vasilev
+# DevOps Labs
 
-## Описание проекта
+Hands-on DevOps practice, step by step.
 
-Репозиторий для изучения DevOps практик в рамках лабораторных работ.
-Включает настройку рабочего окружения, работу с Git/GitHub, CI/CD и другие темы.
+| Lab | Topic |
+|---|---|
+| [lab0](lab0) | Git and GitHub setup: SSH keys, repository, workflow |
+| [lab1](lab1) | Docker basics: images, containers |
+| [lab2](lab2) | Docker Hub and CI: building and pushing an image with GitHub Actions |
+| [lab3](lab3) | Monitoring with Prometheus |
+| [coursework](coursework) | Documentation site with MkDocs, built in a Docker image by CI |
 
-## План изучения DevOps
+CI pipeline: [.github/workflows/docker-build.yml](.github/workflows/docker-build.yml) builds and pushes a Docker image on every push to `main`.
 
-1. **Git и GitHub** — создание репозиториев, ветвление, Pull Requests
-2. **CI/CD** — настройка пайплайнов, автоматизация сборки и тестирования
-3. **Контейнеризация** — Docker, Docker Compose
-4. **Оркестрация** — Kubernetes, Helm
-5. **IaC** — Terraform, Ansible
-6. **Мониторинг** — Prometheus, Grafana
-7. **Cloud** — AWS / GCP / Yandex Cloud
+Reports are written in Russian.
